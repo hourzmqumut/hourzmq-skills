@@ -1,0 +1,216 @@
+hourzmq Source-Available License, Version 1.0
+SPDX-License-Identifier: LicenseRef-hourzmq-1.0
+
+Copyright (c) 2026 HourZmq and HourZmq Contributors. All rights not expressly granted are reserved.
+
+IN SHORT (not a substitute for the terms below): you may use hourzmq for free in any
+personal or commercial project, including products you sell. You may NOT sell, resell,
+market or commercially distribute hourzmq itself — its components, themes, registry
+items or derivatives of them — as a product of their own (for example as a UI kit,
+component library, template, theme pack or design system).
+
+THIS IS NOT AN OPEN SOURCE LICENSE as defined by the Open Source Initiative, because it
+restricts commercial redistribution of the Software on its own.
+
+────────────────────────────────────────────────────────────────────────────────────
+1. DEFINITIONS
+────────────────────────────────────────────────────────────────────────────────────
+
+"Licensor" means the copyright holders of the Software, collectively "HourZmq and
+HourZmq Contributors".
+
+"Software" means everything distributed in this repository or in the hourzmq packages
+and registry, including source code, components, hooks, design tokens, themes, styles,
+registry items, the command-line tool, the MCP server, skill files, examples and
+demos, in source or compiled form, and any portion of them.
+
+"Derivative" means any work that is based on, adapted from, translated from, or
+contains a substantial portion of the Software, in any medium — including ports to
+other frameworks or languages, design files (e.g. Figma, Sketch, Penpot) recreated from
+the Software, and code produced by tools that reproduce the Software.
+
+"End Product" means an application, website, web service, software product, game,
+internal tool or other work that (a) incorporates the Software or a Derivative as a
+part of it, and (b) provides substantial functionality or content of its own beyond
+the Software, such that the Software is not the primary value of the work. A site or
+app you build for yourself, your employer or a client is an End Product.
+
+"Competing Offering" means any product, package, kit, template, theme, starter,
+boilerplate, component library, design system, design file, registry, generator,
+course material or marketplace listing whose primary value lies in the Software or a
+Derivative — that is, anything that lets its recipients build their own interfaces
+with the Software or a Derivative rather than using a finished End Product.
+
+"Market" means to sell, resell, license, sublicense, rent, lease, offer for a fee or
+for any other consideration (including donations required for access, paywalls,
+subscriptions, "pay what you want", bundles, memberships, lead-generation gates or
+advertising-funded download sites), or to list for any of these on a marketplace
+(such as Envato/ThemeForest, Creative Market, Gumroad, Lemon Squeezy, UI8, the Figma
+Community with paid access, app stores or similar).
+
+"You" means the individual or legal entity exercising rights under this License.
+
+────────────────────────────────────────────────────────────────────────────────────
+2. LICENSE GRANT
+────────────────────────────────────────────────────────────────────────────────────
+
+Subject to the terms of this License, the Licensor grants You a worldwide,
+royalty-free, non-exclusive license to:
+
+  (a) use, copy and modify the Software and create Derivatives;
+  (b) incorporate the Software and Derivatives into an unlimited number of End
+      Products, for personal, non-profit, educational or commercial purposes,
+      including End Products made for clients and End Products that You sell,
+      license or provide as a paid service (SaaS);
+  (c) distribute the Software and Derivatives in source or compiled form as part of
+      an End Product, to the extent technically necessary to deliver that End
+      Product (e.g. bundled JavaScript, a client's source repository, an open source
+      End Product's repository); and
+  (d) share the Software and Derivatives free of charge and not as a Competing
+      Offering — for example a public fork for contributing changes back, a bug
+      reproduction, a blog post or tutorial with short excerpts — provided this
+      License and the copyright notices accompany it.
+
+────────────────────────────────────────────────────────────────────────────────────
+3. RESTRICTIONS — NOT FOR SALE
+────────────────────────────────────────────────────────────────────────────────────
+
+You may NOT, without a separate written license from the Licensor:
+
+  (a) Market the Software or any Derivative, alone or as a Competing Offering;
+  (b) distribute the Software or any Derivative as a Competing Offering, whether or
+      not a fee is charged (for example republishing the components under another
+      name as a UI kit, component library, template or theme pack);
+  (c) Market an End Product whose primary value is the Software — including website
+      templates, landing-page templates, dashboard templates, starters and
+      boilerplates sold to others to build upon;
+  (d) make the Software available through a hosted service, registry, code generator
+      or AI tool whose purpose is to let third parties obtain or generate the
+      Software's components for use in their own projects, other than the official
+      hourzmq registry, CLI and MCP server;
+  (e) remove, obscure or alter copyright notices, SPDX license identifiers or this
+      License in source files of the Software or Derivatives (no attribution is
+      required in the user interface of an End Product); or
+  (f) represent that the Software or a Derivative is Your own original work, or that
+      You or Your product is endorsed by hourzmq.
+
+Selling an End Product built with the Software is permitted. Selling the Software is
+not.
+
+────────────────────────────────────────────────────────────────────────────────────
+4. CONDITIONS
+────────────────────────────────────────────────────────────────────────────────────
+
+  (a) Any copy or Derivative of the Software that You distribute under Section 2(c)
+      or 2(d) in source form must include this License (or a link to it) and the
+      copyright and SPDX notices present in the source files.
+  (b) If You distribute the Software or a Derivative to recipients, those recipients
+      receive it under this License; You may not impose terms that grant them rights
+      You do not have, nor remove the restrictions of Section 3.
+  (c) Third-party software that the Software depends on or includes remains under
+      its own license; see THIRD_PARTY_NOTICES.md. This License does not grant any
+      rights to it.
+
+────────────────────────────────────────────────────────────────────────────────────
+5. TRADEMARKS
+────────────────────────────────────────────────────────────────────────────────────
+
+This License does not grant permission to use the "hourzmq" name, logos or other
+marks, except as required to describe the origin of the Software and to reproduce the
+notices required by Section 4. See TRADEMARKS.md.
+
+────────────────────────────────────────────────────────────────────────────────────
+6. PATENTS
+────────────────────────────────────────────────────────────────────────────────────
+
+Each contributor grants You a worldwide, royalty-free, non-exclusive license under
+any patent claims it can license that are necessarily infringed by its contribution
+to the Software, to exercise the rights granted in Section 2. If You initiate patent
+litigation alleging that the Software infringes a patent, all patent licenses granted
+to You under this License terminate on the date such litigation is filed.
+
+────────────────────────────────────────────────────────────────────────────────────
+7. CONTRIBUTIONS
+────────────────────────────────────────────────────────────────────────────────────
+
+Unless You state otherwise in writing, any contribution You intentionally submit for
+inclusion in the Software (a) is licensed under this License, and (b) additionally
+grants the Licensor a perpetual, worldwide, royalty-free, irrevocable license to use,
+modify, sublicense and distribute that contribution under any terms, including more
+permissive ones. You represent that You have the right to make the contribution
+(Developer Certificate of Origin 1.1; see CONTRIBUTING.md).
+
+────────────────────────────────────────────────────────────────────────────────────
+8. TERMINATION
+────────────────────────────────────────────────────────────────────────────────────
+
+Your rights under this License terminate automatically if You breach it. If the
+breach is cured within 30 days after You first become aware of it (for a first
+breach only), Your rights are reinstated. End Products lawfully deployed before
+termination may continue to be operated, but no new copies or Derivatives may be
+distributed. Sections 3, 5, 9 and 10 survive termination.
+
+────────────────────────────────────────────────────────────────────────────────────
+9. DISCLAIMER OF WARRANTY
+────────────────────────────────────────────────────────────────────────────────────
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. YOU ARE SOLELY RESPONSIBLE FOR
+DETERMINING THE APPROPRIATENESS OF USING THE SOFTWARE, INCLUDING ITS ACCESSIBILITY
+AND SECURITY IN YOUR END PRODUCTS.
+
+────────────────────────────────────────────────────────────────────────────────────
+10. LIMITATION OF LIABILITY
+────────────────────────────────────────────────────────────────────────────────────
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR OR
+ANY CONTRIBUTOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES.
+
+────────────────────────────────────────────────────────────────────────────────────
+11. GENERAL
+────────────────────────────────────────────────────────────────────────────────────
+
+If any provision of this License is held unenforceable, it shall be reformed to the
+minimum extent necessary to make it enforceable, and the remaining provisions remain
+in effect. Failure to enforce a provision is not a waiver. The Licensor may publish
+new versions of this License; the Software stays available under the version it was
+distributed with. For commercial redistribution licenses or questions about whether a
+use is permitted, open an issue or contact the maintainers listed in SECURITY.md.
+
+Documentation (docs/, README files, generated component guides and the hub site's
+written content) is licensed separately under Creative Commons
+Attribution-NonCommercial 4.0 International; see LICENSE-DOCS.
+
+════════════════════════════════════════════════════════════════════════════════════
+TÜRKÇE ÖZET — bağlayıcı olan yukarıdaki İngilizce metindir.
+════════════════════════════════════════════════════════════════════════════════════
+
+hourzmq kaynağı açık (source-available) ama PAZARLAMAYA KAPALIDIR; OSI tanımına göre
+"açık kaynak" değildir.
+
+SERBEST (ücretsiz, izin gerekmez):
+  • Kişisel, eğitim, kâr amacı gütmeyen ve TİCARİ projelerinizde kullanmak.
+  • Bileşenleri değiştirmek, uyarlamak, başka framework'lere taşımak.
+  • Müşteri işlerinde kullanmak; hourzmq ile yaptığınız uygulamayı, siteyi ya da
+    SaaS ürününü SATMAK.
+  • Katkı için fork açmak, hata örneği paylaşmak, kısa alıntılı eğitim yazısı yazmak.
+
+YASAK (yazılı ayrı lisans olmadan):
+  • hourzmq'yu, bileşenlerini, temalarını, registry öğelerini ya da bunlardan türetilen
+    işleri SATMAK, yeniden satmak, kiralamak, abonelik/ödeme duvarı arkasına koymak
+    ya da pazaryerinde (ThemeForest, Gumroad, Creative Market, UI8 vb.) listelemek.
+  • Bunları UI kiti, bileşen kütüphanesi, tasarım sistemi, Figma kiti, şablon,
+    starter/boilerplate ya da tema paketi olarak — ücretli veya ücretsiz — kendi
+    ürününüzmüş gibi yeniden yayımlamak.
+  • Asıl değeri hourzmq olan şablonları (landing page, dashboard şablonu vb.) satmak.
+  • Kaynak dosyalardaki telif ve SPDX bildirimlerini silmek. (Uygulamanızın
+    arayüzünde atıf göstermeniz GEREKMEZ.)
+
+KISACA: hourzmq ile yaptığınız ürünü satabilirsiniz; hourzmq'nun kendisini satamazsınız.
+
+Dokümantasyon CC BY-NC 4.0 (atıf, ticari olmayan) lisanslıdır. Üçüncü taraf paketler
+(React, Radix, Motion, GSAP vb.) kendi lisanslarına tabidir — THIRD_PARTY_NOTICES.md.
